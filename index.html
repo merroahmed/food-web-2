@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restoran — Fine Dining Experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">🍴</span>
+      <span class="logo-text">Restoran</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#booking">Reservation</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#booking" class="btn-book-nav">Book a Table</a>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=80" alt="hero food" class="hero-img">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-tag">Welcome to Restoran</p>
+    <h1 class="hero-title">Enjoy Our<br><em>Delicious Meals</em></h1>
+    <p class="hero-sub">Fresh ingredients, bold flavors, unforgettable moments — every single plate.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="#booking" class="btn-ghost">Book a Table</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span></span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-img-wrap">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="restaurant interior" class="about-img">
+      <div class="about-badge">
+        <span class="badge-num">15+</span>
+        <span class="badge-txt">Years of Excellence</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">A Passion for Food,<br>A Love for People</h2>
+      <p>We believe great food is more than sustenance — it's a story told on a plate. Our chefs craft every dish with locally sourced ingredients and generations of culinary tradition.</p>
+      <p>From intimate dinners to grand celebrations, we set the stage for moments you'll never forget.</p>
+      <div class="about-stats">
+        <div class="stat"><strong>120+</strong><span>Menu Items</span></div>
+        <div class="stat"><strong>50k+</strong><span>Happy Guests</span></div>
+        <div class="stat"><strong>12</strong><span>Expert Chefs</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <p class="section-tag center">Our Menu</p>
+    <h2 class="section-title center">Crafted with Passion</h2>
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-tab="breakfast">🍳 Breakfast</button>
+      <button class="tab-btn" data-tab="lunch">🍔 Lunch</button>
+      <button class="tab-btn" data-tab="dinner">🍷 Dinner</button>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+  <div class="booking-bg">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80" alt="restaurant" class="booking-bg-img">
+    <div class="booking-overlay"></div>
+  </div>
+  <div class="container booking-inner">
+    <div class="booking-text">
+      <p class="section-tag light">Reservations</p>
+      <h2 class="section-title light">Reserve Your<br><em>Table Online</em></h2>
+      <p class="booking-desc">Secure your spot for an extraordinary dining experience. Special occasions welcome.</p>
+    </div>
+    <form class="booking-form" id="bookingForm">
+      <div class="form-row">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+      </div>
+      <div class="form-row">
+        <input type="date" id="dateInput" required>
+        <input type="time" id="timeInput" required>
+      </div>
+      <div class="form-row">
+        <select required>
+          <option value="">No. of Guests</option>
+          <option>1 Person</option>
+          <option>2 People</option>
+          <option>3 People</option>
+          <option>4 People</option>
+          <option>5+ People</option>
+        </select>
+        <input type="tel" placeholder="Phone Number">
+      </div>
+      <textarea placeholder="Special Request (allergies, occasion, seating preference…)" rows="3"></textarea>
+      <button type="submit" class="btn-primary full">Book Now</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <p class="section-tag center">Testimonials</p>
+    <h2 class="section-title center">Our Clients Say</h2>
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card active">
+          <div class="stars">★★★★★</div>
+          <p>"The food was absolutely phenomenal. Every bite was a new discovery — the kind of meal you talk about for weeks."</p>
+          <div class="testi-author"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt=""><div><strong>James Carter</strong><span>Food Critic</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Celebrated our anniversary here and it was perfect. The staff went above and beyond. We'll be back every year."</p>
+          <div class="testi-author"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt=""><div><strong>Sarah Mitchell</strong><span>Regular Guest</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best dining experience in the city. The ambiance, service, and flavors all come together in a way that feels truly special."</p>
+          <div class="testi-author"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt=""><div><strong>David Osei</strong><span>Chef & Blogger</span></div></div>
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots">
+        <span class="dot active" data-i="0"></span>
+        <span class="dot" data-i="1"></span>
+        <span class="dot" data-i="2"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><span class="logo-icon">🍴</span><span class="logo-text">Restoran</span></div>
+      <p>A place where every meal tells a story and every guest is family.</p>
+      <div class="social-links">
+        <a href="#">f</a><a href="#">in</a><a href="#">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#booking">Reservation</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>📍 123 Street, New York, USA</li>
+        <li>📞 +012 345 67890</li>
+        <li>✉️ info@restoran.com</li>
+      </ul>
+      <h4 style="margin-top:1.5rem">Opening Hours</h4>
+      <ul>
+        <li>Mon – Sat: 09AM – 09PM</li>
+        <li>Sunday: 10AM – 08PM</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Subscribe for weekly specials and exclusive offers.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email" id="newsletterEmail">
+        <button onclick="subscribeNewsletter()">Sign Up</button>
+      </div>
+      <p class="nl-msg" id="nlMsg"></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Restoran. All rights reserved.</p>
+    <div><a href="#">Home</a><a href="#">Cookies</a><a href="#">Help</a><a href="#">FAQs</a></div>
+  </div>
+</footer>
+
+<a href="#home" class="scroll-top" id="scrollTop">↑</a>
+
+<script src="app.js"></script>
+</body>
+</html>
